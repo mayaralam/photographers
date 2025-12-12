@@ -2,6 +2,7 @@ import { ErrorMessage, Field, Form, Formik } from "formik";
 import * as yup from "yup";
 import { useNavigate } from "react-router-dom";
 import toast from "react-hot-toast";
+import log from "../assets/log.png";
 export default function Register() {
   const navigate = useNavigate();
   const validationSchema = yup.object({
@@ -127,10 +128,10 @@ export default function Register() {
             )}
           </Formik>
         </div>
-        <div
-          className="bg-cover bg-center bg-no-repeat hidden md:block"
-          style={{ backgroundImage: "url('src/assets/log.png')" }}
-        ></div>
+       <img
+             className="bg-cover bg-center h-full bg-no-repeat hidden md:block"
+            src={log}
+           />
       </div>
     </div>
   );
