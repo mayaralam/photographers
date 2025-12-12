@@ -38,7 +38,7 @@ export default function login() {
     }
   };
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 min-h-99 mt-18 container mx-auto shadow-lg rounded-lg overflow-hidden px-4 md:w-6xl w-lg">
+    <div className="grid grid-cols-1 md:grid-cols-2 min-h-99 mt-15 container mx-auto shadow-lg rounded-lg overflow-hidden px-4 md:w-6xl w-lg">
       <div className="flex flex-col justify-center px-8 py-12 bg-white dark:bg-gray-800 text-right">
         <h2 className="text-3xl font-bold mb-2 text-gray-800 dark:text-gray-200">تسجيل الدخول</h2>
         <p className="text-gray-500 dark:text-gray-300 mb-6">مرحباً بك مرة أخرى</p>

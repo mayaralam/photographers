@@ -30,7 +30,7 @@ export default function Register() {
   };
   return (
     <div>
-      <div className="grid grid-cols-1 md:grid-cols-2 min-h-[83vh] mt-18 container mx-auto shadow-lg rounded-lg overflow-hidden px-4 md:w-6xl w-lg">
+      <div className="grid grid-cols-1 md:grid-cols-2 min-h-[83vh] mt-15 container mx-auto shadow-lg rounded-lg overflow-hidden px-4 md:w-6xl w-lg">
         <div className="flex flex-col justify-center px-8 py-12 bg-white dark:bg-gray-800 text-right">
           <h2 className="text-2xl font-bold mb-2 text-gray-800 dark:text-gray-200">
             أنشئ حسابك و احجز جلسة تصويرك الآن
